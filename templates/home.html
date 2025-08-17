@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>Home</title>
+{% endblock title %}
+
+
+
+{% block content %}
+
+      <!-- Left Sidebar -->
+      {% include "sidebar.html" %}
+
+      <!-- Posts Feed -->
+      <div class="col-md-6">
+        <div class="card mb-3">
+          <div class="card-body">
+            <form>
+              <textarea class="form-control mb-2" rows="2" placeholder="What's on your mind?"></textarea>
+              <button class="btn btn-primary">Post</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Example Post -->
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">John Doe</h5>
+            <p class="card-text">This is my first post on MySocial!</p>
+            <button class="btn btn-sm btn-outline-primary">Like</button>
+            <button class="btn btn-sm btn-outline-secondary">Comment</button>
+          </div>
+        </div>
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">John Doe</h5>
+            <p class="card-text">This is my first post on MySocial!</p>
+            <button class="btn btn-sm btn-outline-primary">Like</button>
+            <button class="btn btn-sm btn-outline-secondary">Comment</button>
+          </div>
+        </div>
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">John Doe</h5>
+            <p class="card-text">This is my first post on MySocial!</p>
+            <button class="btn btn-sm btn-outline-primary">Like</button>
+            <button class="btn btn-sm btn-outline-secondary">Comment</button>
+          </div>
+        </div>
+        <div class="card mb-3">
+          <div class="card-body">
+            <h5 class="card-title">John Doe</h5>
+            <p class="card-text">This is my first post on MySocial!</p>
+            <button class="btn btn-sm btn-outline-primary">Like</button>
+            <button class="btn btn-sm btn-outline-secondary">Comment</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Sidebar -->
+      <div class="col-md-3">
+        <h5>Suggestions</h5>
+        <ul class="list-group">
+          <li class="list-group-item">Jane Smith <button class="btn btn-sm btn-primary float-end">Add</button></li>
+          <li class="list-group-item">Alex Brown <button class="btn btn-sm btn-primary float-end">Add</button></li>
+        </ul>
+      </div>
+
+{% endblock content %}
