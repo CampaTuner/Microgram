@@ -6,19 +6,16 @@
 
   <div class="collapse navbar-collapse d-flex justify-content-between " id="navbarSupportedContent">
     <ul class="navbar-nav mr-auto">
-     
       <li class="nav-item">
         <a class="nav-link" href="{% url "login" %}">Login</a>
       </li>
       <li class="nav-item">
         <a class="nav-link" href="{% url "register" %}">Register</a>
       </li>
-      
-     
     </ul>
-    <form class="form-inline my-2 d-flex my-lg-0">
+    {% comment %} <form class="form-inline my-2 d-flex my-lg-0">
       <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
       <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
-    </form>
+    </form> {% endcomment %}
   </div>
 </nav>

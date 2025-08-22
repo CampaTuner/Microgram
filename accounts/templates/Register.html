@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>Register</title>
+{% endblock title %}
+
+
+{% block sidebar_disabled_content %}
+
+
+<div class="container h-100 mt-5 ms-5 ps-5" style="width: 100vw;">
+  <div class="row d-flex justify-content-center align-items-center h-100 ms-5">
+    <div class="col-lg-12 col-xl-11">
+      <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body p-md-5">
+          <div class="row justify-content-center">
+            
+            <!-- Form Section -->
+            <div class="col-md-10 col-lg-6 col-xl-5 order-2 order-lg-1">
+              <p class="text-center h1 fw-bold mb-5 mt-4 text-primary">Sign Up</p>
+
+              <form class="mx-1 mx-md-4" method="post">
+                {% csrf_token %}
+                <!-- Fullname -->
+                <div class="mb-4">
+                  <label class="form-label text-primary" for="loginName">Your Username</label>
+                  <input type="text" id="loginName" name="name" class="form-control" placeholder="John Doe" required />
+                </div>
+
+                <!-- Email -->
+                <div class="mb-4">
+                  <label class="form-label text-primary" for="loginEmail">Your Email</label>
+                  <input type="email" id="loginEmail" name="email" class="form-control" placeholder="johndoe@gmail.com" required />
+                </div>
+
+                <!-- Password -->
+                <div class="mb-4">
+                  <label class="form-label text-primary" for="loginPassword">Password</label>
+                  <input type="password" id="loginPassword" name="password" class="form-control" placeholder="Enter Password" required />
+                </div>
+
+                <!-- Submit -->
+                <div class="d-grid mb-3">
+                  <button type="submit" class="btn btn-primary btn-lg">Sign Up</button>
+                </div>
+
+                <!-- Redirect to Register -->
+                <p class="text-center small">
+                  Already have an account? <a href="{% url 'login' %}">Sign in</a>
+                </p>
+              </form>
+            </div>
+
+            <!-- Image Section -->
+            <div class="col-md-10 col-lg-6 col-xl-7 d-flex align-items-center order-1 order-lg-2">
+              <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-registration/draw1.webp"
+                   class="img-fluid" alt="Login illustration">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock sidebar_disabled_content %}
+
