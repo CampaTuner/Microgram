@@ -2,8 +2,10 @@
         <div class="list-group">
           <a href="{% url "home" %}" class="list-group-item list-group-item-action active">Home</a>
           <a href="{% url "posts" %}" class="list-group-item list-group-item-action">Posts</a>
+          {% if  user.is_authenticated %}
           <a href="{% url "saved" %}" class="list-group-item list-group-item-action">Saved</a>
           <a href="{% url "profile" %}" class="list-group-item list-group-item-action">Profile</a>
           <a href="{% url "settings" %}" class="list-group-item list-group-item-action">Settings</a>
+          {% endif %}
         </div>
 </div>

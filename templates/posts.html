@@ -1,12 +1,45 @@
 {% extends "base.html" %}
 
 {% block title %}
-<title>My Profile</title>
+<title>Recent Posts</title>
 {% endblock title %}
 
 
 {% block content %}
 <!-- Left Sidebar -->
-      {% include "sidebar.html" %}
-<h1>hello from Posts </h1>
+{% include "sidebar.html" %}
+<h1>Recent Posts </h1>
+<div class="col-md-6">
+    {% for post in posts %}
+    <!-- Post Image -->
+    {% if post.image %}
+      <img src="{{ post.image.url }}" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Post Image">
+    {% endif %}
+
+    <div class="card-body mb-4 shadow p-4 rounded">
+      <!-- Post Title -->
+      <h5 class="card-title fw-bold text-dark">
+        {{ post.title|truncatewords:5 }}
+      </h5>
+
+      <!-- Post Description -->
+      <p class="card-text text-muted">
+        {{ post.description|truncatewords:20 }}
+      </p>
+
+      <!-- Buttons -->
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-outline-primary btn-sm px-3">
+          👍 Like
+        </button>
+        <button class="btn btn-outline-secondary btn-sm px-3">
+          Read More👁️
+        </button>
+      </div>
+    </div>
+{% empty %}
+  <p class="text text-muted mt-4">No Posts Available</p>
+{% endfor %}
+</div>
+
 {% endblock content %}
